@@ -75,6 +75,19 @@ npm run test
 ```
 
 *Note: Available scripts may vary depending on the project's package.json configuration.*
+## 🤝 Contributing
+
+Contributions are welcome!
+
+To contribute to Docshield:
+
+1. Fork the repository (if contributing from an external account).
+2. Create a new branch for your changes.
+3. Make your changes and test them locally.
+4. Commit your changes with a clear message.
+5. Submit a pull request describing your improvements.
+
+Please ensure your contributions are clear, relevant, and properly documented.
 
 ## 📁 Project Structure
 
