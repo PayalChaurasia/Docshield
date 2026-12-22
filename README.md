@@ -89,6 +89,17 @@ To contribute to Docshield:
 
 Please ensure your contributions are clear, relevant, and properly documented.
 
+## 🔒 Security & Privacy
+
+Docshield is designed with a privacy-first approach to document handling.
+
+- Only upload documents that you are authorized to share.
+- Avoid exposing sensitive document information in logs or error messages.
+- Keep dependencies and application components updated.
+- Report potential security vulnerabilities responsibly.
+
+Protecting document integrity and user privacy is a core priority of Docshield.
+
 ## 📁 Project Structure
 
 ```text
