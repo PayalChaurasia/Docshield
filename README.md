@@ -27,6 +27,54 @@ Built for speed and reliability, it provides intuitive workflows for validating 
 
 
 ---
+## 🚀 Getting Started
+
+Follow these steps to set up Docshield locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js (v18 or later)
+- npm or Bun
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Docshield
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal to access Docshield.
+
+### Running Tests
+
+Execute the following command to run the test suite:
+
+```bash
+npm run test
+```
+
+*Note: Available scripts may vary depending on the project's package.json configuration.*
 
 ## 📁 Project Structure
 
